@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://nice2cu.github.io/sitemap.xml
